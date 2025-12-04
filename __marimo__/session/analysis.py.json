@@ -1,0 +1,60 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.2"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "132535a4dae0be1afd6a4e679397f613",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "c8be95e47214a910732a4107eb1a98ce",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='MJUe-0' random-id='3b32b5b4-b473-e1c9-9e71-c9900d3d70b6'><marimo-slider data-initial-value='5' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Choose n (1\u201320)&lt;/span&gt;&lt;/span&gt;&quot;' data-start='1' data-stop='20' data-step='1' data-steps='[]' data-debounce='false' data-disabled='false' data-orientation='&quot;horizontal&quot;' data-show-value='true' data-include-input='false' data-full-width='false'></marimo-slider></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "a031b8b3b838ad8e8d032c05674900ce",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Running sum of integers 1..10: <code>[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]</code> (total = 55)</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "110a34aee772be6987b1f32fe7aa2045",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"slider-driven-computation\">Slider-Driven Computation</h3>\n<span class=\"paragraph\">You chose <strong>n = 10</strong> using the slider.</span>\n<span class=\"paragraph\">We computed the sum of the integers from 1 to n:</span>\n<marimo-tex class=\"arithmatex\">||[\n\\sum_{k=1}^10 k = \\frac{n(n+1)}{2}\n||]</marimo-tex><span class=\"paragraph\">For your current value of n:</span>\n<marimo-tex class=\"arithmatex\">||[\n\\text{sum} = 55\n||]</marimo-tex><span class=\"paragraph\">From an algorithmic complexity point of view, this loop runs in\n<strong><marimo-tex class=\"arithmatex\">||(O(n)||)</marimo-tex></strong> time because it iterates once for each integer from 1 to n.</span>\n<hr />\n<span class=\"paragraph\"><strong>Author email (in code comments):</strong> <code>22f3001170@ds.study.iitm.ac.in</code></span></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
